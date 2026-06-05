@@ -18,6 +18,9 @@ set(msg_files
   "msg/ZoomInfo.msg"
   "msg/AITrackingTarget.msg"
   "msg/FirmwareVersion.msg"
+  "msg/GimbalRateCmd.msg"
+  "msg/GimbalAttitudeCmd.msg"
+  "msg/GimbalSaturation.msg"
 )
 
 set(srv_files
